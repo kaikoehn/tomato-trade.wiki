@@ -1,3 +1,3 @@
 * [[Game Screen|Game Screen]]
-* [[Master Screen|Master Scree]]
-* [[Player Screen|Player Scree]]
+* [[Master Screen|Master Screen]]
+* [[Player Screen|Player Screen]]
