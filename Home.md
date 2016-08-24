@@ -1,6 +1,4 @@
 # Screens
-* [[Game Screen|Game_Screen-ref]]
+* [[Game Screen|Game Screen]]
 * Master Screen
 * Player Screen
-
-# Game Screen Game_Screen-ref
