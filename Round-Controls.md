@@ -7,20 +7,20 @@ Click **Start Game**Start Game to start playing. However, although a default con
 Click **Game Config** to create or paste a game configuration. Clicking **Game Config** will show the **Game Configuration Panel**. Changes in the **Game Configuration Panel** have to be saved.
 ![](https://github.com/kaikoehn/tomato-trade/blob/master/ImageWiki/7.png)
 
-* This row configures the **number of trades** and the **type of round** (weekly/daily) for the current game
-![](https://github.com/kaikoehn/tomato-trade/blob/master/ImageWiki/8.png)
+  * This row configures the **number of trades** and the **type of round** (weekly/daily) for the current game
+  ![](https://github.com/kaikoehn/tomato-trade/blob/master/ImageWiki/8.png)
 
-* The following row configures the **retailPrice** per each round.
-![](https://github.com/kaikoehn/tomato-trade/blob/master/ImageWiki/9.png)
+  * The following row configures the **retailPrice** per each round.
+  ![](https://github.com/kaikoehn/tomato-trade/blob/master/ImageWiki/9.png)
 
-* The platform allows the Master to configure different settings per each round. These include **fines**, **fixedCost**, and **minutesPerRound**
-![](https://github.com/kaikoehn/tomato-trade/blob/master/ImageWiki/10.png)
+  * The platform allows the Master to configure different settings per each round. These include **fines**, **fixedCost**, and **minutesPerRound**
+  ![](https://github.com/kaikoehn/tomato-trade/blob/master/ImageWiki/10.png)
 
-* The player configuration can be accomplished by including the **type of player**, and the **number of tomatoes** to be traded per round. Type of player can be **Buyers** (b1, b2, b3...bn) and **Sellers** (s1, s2, s3...sn)
-![](https://github.com/kaikoehn/tomato-trade/blob/master/ImageWiki/11.png)
+  * The player configuration can be accomplished by including the **type of player**, and the **number of tomatoes** to be traded per round. Type of player can be **Buyers** (b1, b2, b3...bn) and **Sellers** (s1, s2, s3...sn)
+  ![](https://github.com/kaikoehn/tomato-trade/blob/master/ImageWiki/11.png)
 
-* The following rows will configure external offer per round. “**b1**” is the type of player, “**_extPrice**” will configure the external offer price, and “**_extTomato**” will configure the external offer tomatoes.  
-![](https://github.com/kaikoehn/tomato-trade/blob/master/ImageWiki/12.png)
+  * The following rows will configure external offer per round. “**b1**” is the type of player, “**_extPrice**” will configure the external offer price, and “**_extTomato**” will configure the external offer tomatoes.  
+  ![](https://github.com/kaikoehn/tomato-trade/blob/master/ImageWiki/12.png)
 
 3. Revert Settings
 Clicking **Revert Settings** will revert any change performed to the round configuration.
