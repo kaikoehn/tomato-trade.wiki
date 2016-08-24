@@ -36,4 +36,7 @@
     This section will show the last 5 transactions performed by the player.
 
 4. **Previous Accepted Offer**
+
+    ![](https://github.com/kaikoehn/tomato-trade/blob/master/ImageWiki/30.png)
+
     This section will show the last offers accepted by the player.
